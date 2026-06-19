@@ -28,7 +28,8 @@
 ## 📸 效果展示
 
 ### 示例 1：日落风景
-**输入图片**：日落时分的天空
+
+![日落风景](assets/demo/sunset-example.jpg)
 
 **提取结果**：
 - 明黄 (#FFA238，占37.7%)
@@ -39,7 +40,8 @@
 **色彩氛围**：鲜艳活泼
 
 ### 示例 2：淡紫包包
-**输入图片**：淡紫色手提包
+
+![淡紫包包](assets/demo/purple-bag-example.png)
 
 **提取结果**：
 - 月白 (#CCD5D5，占38.9%)
@@ -247,8 +249,8 @@ for color in result.dominant_colors:
 
 ## 📮 联系方式
 
-- 项目主页：[GitHub](https://github.com/whitedoris091-debug/chinese-color-extractor)
-- 问题反馈：[Issues](https://github.com/whitedoris091-debug/chinese-color-extractor/issues)
+- 项目主页：[GitHub](https://github.com/whitedoris091-debug/-chinese-color-extractor)
+- 问题反馈：[Issues](https://github.com/whitedoris091-debug/-chinese-color-extractor/issues)
 - 邮箱：whitedoris091@gmail.com
 
 ---
